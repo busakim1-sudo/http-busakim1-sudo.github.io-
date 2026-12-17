@@ -350,17 +350,28 @@
   .portrait-cap span { display: block; margin-top: 4px; font-size: 11.5px; opacity: 0.82; }
   .seal {
     position: absolute; left: -14px; bottom: 34px;
-    display: grid; place-items: center; text-align: center;
-    width: 92px; height: 92px; padding: 8px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 3px; text-align: center;
+    width: 98px; height: 98px; padding: 6px;
     border-radius: 50%;
     background: var(--surface);
     border: 1px solid var(--line-strong);
     box-shadow: var(--shadow-soft);
     font-family: var(--font-latin);
-    font-size: 8.5px; letter-spacing: 0.14em; line-height: 1.5; text-transform: uppercase;
+    font-size: 8.5px; letter-spacing: 0.14em; line-height: 1.2; text-transform: uppercase;
+    color: var(--rose-deep); white-space: nowrap;
+  }
+  .seal-top { display: block; font-size: 8px; letter-spacing: 0.13em; line-height: 1.2; }
+  .seal-region {
+    display: block;
+    font-family: var(--font-sans); font-size: 10.5px; font-weight: 700;
+    letter-spacing: 0.005em; line-height: 1.2; text-transform: none;
     color: var(--rose-deep);
   }
-  .seal b { display: block; font-family: var(--font-serif); font-size: 17px; letter-spacing: 0; color: var(--ink); }
+  .seal b {
+    display: block; font-family: var(--font-serif); font-size: 16px;
+    font-weight: 600; letter-spacing: 0; line-height: 1.1; color: var(--ink);
+  }
 
   /* ---------- stats ---------- */
   .stats {
@@ -878,8 +889,10 @@
     .brand b { font-size: 13.5px; letter-spacing: 0.2em; }
     .cta { padding: 9px 14px; font-size: 12.5px; }
     .hero h1 { font-size: clamp(52px, 17vw, 68px); }
-    .seal { width: 78px; height: 78px; font-size: 7.5px; right: -2px; }
-    .seal b { font-size: 15px; }
+    .seal { width: 84px; height: 84px; padding: 5px; gap: 2px; font-size: 7.5px; right: -2px; }
+    .seal-top { font-size: 7px; letter-spacing: 0.11em; }
+    .seal-region { font-size: 9.2px; }
+    .seal b { font-size: 14px; }
   }
 </style>
 <noscript><style>.rv{opacity:1;transform:none}</style></noscript>
@@ -965,7 +978,7 @@
               <span>클릭하여 갤러리 확대 보기</span>
             </div>
           </div>
-          <div class="seal" aria-hidden="true">Miss Korea<br><b>2025 · 善</b></div>
+          <div class="seal" aria-hidden="true"><span class="seal-top">Miss Korea</span><span class="seal-region">대전세종충청</span><b>2025 · 善</b></div>
         </div>
       </div>
 
