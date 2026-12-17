@@ -174,7 +174,7 @@
   /* Quick Actions */
   .actions {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 8px;
     padding: 16px 18px;
     background: var(--paper-2);
@@ -366,6 +366,22 @@
     background: var(--paper-2);
     border: 1px solid var(--line);
   }
+  .contact-note {
+    margin: 0 0 10px;
+    padding: 9px 11px;
+    border-radius: 11px;
+    background: #fff;
+    border: 1px solid rgba(228, 116, 143, 0.28);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink-2);
+    line-height: 1.5;
+  }
+  .contact-note-link {
+    color: var(--rose-700);
+    font-weight: 800;
+    text-decoration: none;
+  }
   .contact-row {
     display: flex;
     align-items: center;
@@ -382,7 +398,7 @@
   .copy-mini {
     border: 1px solid var(--line);
     background: #fff;
-    color: var(--navy-900);
+    color: var(--rose-700);
     font-size: 11px;
     font-weight: 700;
     padding: 4px 9px;
@@ -455,18 +471,14 @@
     </header>
 
     <div class="actions">
-      <a class="act-btn primary" href="tel:+821082875016">
-        <span class="ico">📞</span>
-        <span>전화하기</span>
+      <a class="act-btn primary" href="https://www.instagram.com/da.xeog/" target="_blank" rel="noopener">
+        <span class="ico">💬</span>
+        <span>인스타 DM</span>
       </a>
       <button class="act-btn" type="button" id="focusContactBtn">
         <span class="ico">✉️</span>
         <span>이메일·카톡</span>
       </button>
-      <a class="act-btn" href="https://www.instagram.com/da.xeog/" target="_blank" rel="noopener">
-        <span class="ico">📸</span>
-        <span>인스타</span>
-      </a>
       <button class="act-btn" type="button" id="saveVcfBtn">
         <span class="ico">🪪</span>
         <span>명함저장</span>
@@ -620,6 +632,7 @@
 
       <!-- Contact Block -->
       <div class="contact-card" id="contactCard">
+        <p class="contact-note">섭외·진행 문의는 인스타그램 DM(<a class="contact-note-link" href="https://www.instagram.com/da.xeog/" target="_blank" rel="noopener">@da.xeog</a>) 또는 이메일로 편하게 연락 주세요.</p>
         <div class="contact-row">
           <span class="c-label">이메일</span>
           <span class="c-val">busakim1@naver.com</span>
@@ -673,7 +686,6 @@
       "FN:김다형 아나운서",
       "N:김;다형;;;",
       "TITLE:아나운서 · MC · 모델",
-      "TEL;TYPE=CELL:+821082875016",
       "EMAIL;TYPE=INTERNET:busakim1@naver.com",
       "URL:https://www.instagram.com/da.xeog/",
       "NOTE:2025 미스코리아 대전세종충청 선 / 카카오톡 ID: dihes",
