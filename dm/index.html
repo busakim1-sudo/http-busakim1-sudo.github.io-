@@ -477,7 +477,7 @@
       </a>
       <button class="act-btn" type="button" id="focusContactBtn">
         <span class="ico">✉️</span>
-        <span>이메일·카톡</span>
+        <span>이메일</span>
       </button>
       <button class="act-btn" type="button" id="saveVcfBtn">
         <span class="ico">🪪</span>
@@ -641,10 +641,6 @@
           <span class="c-label">인스타그램</span>
           <a class="c-val" href="https://www.instagram.com/da.xeog/" target="_blank" rel="noopener">@da.xeog</a>
         </div>
-        <div class="contact-row">
-          <span class="c-label">카카오톡 ID</span>
-          <span class="c-val">dihes</span>
-        </div>
       </div>
     </div>
   </div>
@@ -676,7 +672,7 @@
 
   document.getElementById("focusContactBtn").addEventListener("click", () => {
     document.getElementById("contactCard").scrollIntoView({ behavior: "smooth", block: "center" });
-    showToast("busakim1@naver.com · 카톡 dihes");
+    showToast("busakim1@naver.com");
   });
 
   document.getElementById("saveVcfBtn").addEventListener("click", () => {
@@ -688,7 +684,7 @@
       "TITLE:아나운서 · MC · 모델",
       "EMAIL;TYPE=INTERNET:busakim1@naver.com",
       "URL:https://www.instagram.com/da.xeog/",
-      "NOTE:2025 미스코리아 대전세종충청 선 / 카카오톡 ID: dihes",
+      "NOTE:2025 미스코리아 대전세종충청 선",
       "END:VCARD"
     ].join("\r\n");
     const blob = new Blob([vcf], { type: "text/vcard;charset=utf-8" });
